@@ -10,7 +10,7 @@ internal static class L
 
     // step by step trace, flip off once you're happy with it
     public static bool Chatty = true;
-    public static void Log(string m) { if (Chatty) _s.LogInfo("[coal] " + m); }
+    public static void Log(string m) { if (Chatty) _s.LogInfo(m); }
 
     public static void Info(string m) => _s.LogInfo(m);
     public static void Warn(string m) => _s.LogWarning(m);
